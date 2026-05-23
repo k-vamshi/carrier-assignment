@@ -1,0 +1,76 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+*.so
+.venv/
+venv/
+env/
+.env.venv
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+*.egg
+
+# Node / npm
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.npm
+.eslintcache
+**/dist/
+build/
+*.tsbuildinfo
+
+# Env and local config
+.env
+.env.*
+!.env.example
+!.env.production.example
+
+# IDE / Editor
+.vscode/*.log
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+.project
+.classpath
+*.sublime-project
+*.sublime-workspace
+
+# CDK
+infra/cdk.out/
+infra/node_modules/
+
+# OS
+.DS_Store
+Thumbs.db
+.AppleDouble
+.LSOverride
+._*
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+
+# Temp / Cache
+tmp/
+temp/
+.cache/
+.env.local
+
+# Docker (if needed for local builds)
+.dockerignore
+docker-compose.override.yml

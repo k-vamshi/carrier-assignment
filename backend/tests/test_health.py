@@ -1,0 +1,16 @@
+from httpx import ASGITransport, AsyncClient
+
+from app.main import app
+
+
+async def test_healthcheck() -> None:
+    async with AsyncClient(
+        transport=ASGITransport(app=app),
+        base_url="http://test",
+    ) as client:
+        response = await client.get("/health")
+
+    assert response.status_code == 200
+    body = response.json()
+    assert body["status"] in {"ok", "degraded"}
+    assert body["storage"] in {"ok", "down"}
